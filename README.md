@@ -43,3 +43,7 @@ Prepare   Configure   Train   Evaluate
 # CLI demonstration
 
 **Cluster login**
+Login node, compute node, scratch storage
+```
+ssh -p 4422 dlapp@paramrudra.cdacb.in
+```
