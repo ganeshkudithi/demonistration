@@ -40,3 +40,5 @@ Benchmarks, inference engines and endpoints
 ```
 Prepare   Configure   Train   Evaluate
 ```
+#CLI demonstration
+**Cluster login**
