@@ -37,4 +37,6 @@ Benchmarks, inference engines and endpoints
 
 **ExaAI workflow**
 
-`Prepare   Configure   Train   Evaluate`
+`
+Prepare   Configure   Train   Evaluate
+`
